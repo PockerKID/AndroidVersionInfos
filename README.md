@@ -95,6 +95,7 @@
 
 |                         AGP version                          | Minimum required Gradle version | SDK Build Tools |      NDK      | JDK  |
 | :----------------------------------------------------------: | :-----------------------------: | :-------------: | :-----------: | :--: |
+| [9.3](https://developer.android.com/build/releases/agp-9-3-0-release-notes) |              9.5.0              |     36.0.0      | 28.2.13676358 |  17  |
 | [9.2](https://developer.android.com/build/releases/agp-9-2-0-release-notes) |              9.4.1              |     36.0.0      | 28.2.13676358 |  17  |
 | [9.1](https://developer.android.com/build/releases/agp-9-1-0-release-notes) |              9.3.1              |     36.0.0      | 28.2.13676358 |  17  |
 | [9.0](https://developer.android.com/build/releases/agp-9-0-0-release-notes) |              9.1.0              |     36.0.0      | 28.2.13676358 |  17  |
@@ -148,14 +149,15 @@
 
 |                    Android Studio version                    | Required AGP version | Minimum AGP version |        API level        |
 | :----------------------------------------------------------: | :------------------: | :-----------------: | :---------------------: |
-| [Quail 2 \|2026.1.1<sup>Canary</sup>](https://developer.android.com/studio/preview/features#2026.1.2) |       4.0-9.2        |                     |                         |
-| [Quail 1 \|2026.1.1](https://developer.android.com/studio/releases) |       4.0-9.2        |                     |                         |
-| [Panda 4 \|2025.3.4](https://developer.android.com/studio/releases/past-releases/as-panda-4-release-notes) |       4.0-9.2        |                     |                         |
-| [Panda 3 \|2025.3.3](https://developer.android.com/studio/releases/past-releases/as-panda-3-release-notes) |       4.0-9.1        |        9.1.1        |           37            |
-| [Panda 2 \|2025.3.2](https://developer.android.com/studio/releases/past-releases/as-panda-2-release-notes) |       4.0-9.1        |                     |                         |
-| [Panda 1 \| 2025.3.1](https://developer.android.com/studio/releases/past-releases/as-panda-1-release-notes) |       4.0-9.0        |                     |                         |
-| [Otter 3 Feature Drop \| 2025.2.3](https://developer.android.com/studio/releases/past-releases/as-otter-3-feature-drop-release-notes) |       4.0-9.0        |                     |                         |
-| [Otter 2 Feature Drop \| 2025.2.2](https://developer.android.com/studio/releases/past-releases/as-otter-2-feature-drop-release-notes) |       4.0-8.13       |                     |                         |
+| [Quail 3 \|2026.1.3<sup>RC</sup>](https://developer.android.com/studio/preview/features#2026.1.3) |       7.1-9.3        |                     |                         |
+| [Quail 2 \|2026.1.2](https://developer.android.com/studio/releases) |       7.1-9.3        |                     |                         |
+| [Quail 1 \|2026.1.1](https://developer.android.com/studio/releases/past-releases/as-quail-1-release-notes) |       7.1-9.2        |                     |                         |
+| [Panda 4 \|2025.3.4](https://developer.android.com/studio/releases/past-releases/as-panda-4-release-notes) |       7.1-9.2        |                     |                         |
+| [Panda 3 \|2025.3.3](https://developer.android.com/studio/releases/past-releases/as-panda-3-release-notes) |       7.0-9.1        |        9.1.1        |           37            |
+| [Panda 2 \|2025.3.2](https://developer.android.com/studio/releases/past-releases/as-panda-2-release-notes) |       7.0-9.1        |                     |                         |
+| [Panda 1 \| 2025.3.1](https://developer.android.com/studio/releases/past-releases/as-panda-1-release-notes) |       7.0-9.0        |                     |                         |
+| [Otter 3 Feature Drop \| 2025.2.3](https://developer.android.com/studio/releases/past-releases/as-otter-3-feature-drop-release-notes) |       4.2-9.0        |                     |                         |
+| [Otter 2 Feature Drop \| 2025.2.2](https://developer.android.com/studio/releases/past-releases/as-otter-2-feature-drop-release-notes) |       4.1-8.13       |                     |                         |
 | [Otter \| 2025.2.1](https://developer.android.com/studio/releases/past-releases/as-otter-release-notes) |       4.0-8.13       |                     |                         |
 | [Narwhal 4 Feature Drop \| 2025.1.4](https://developer.android.com/studio/releases/past-releases/as-narwhal-4-feature-drop-release-notes) |       4.0-8.13       |                     |                         |
 | [Narwhal 3 Feature Drop \| 2025.1.3](https://developer.android.com/studio/releases) |       4.0-8.13       |       8.13.0        |          36.1           |
@@ -188,7 +190,8 @@
 
 |  KGP version  | Gradle versions | AGP versions |
 | :-----------: | :-------------: | :----------: |
-|    2.3.20     |   7.6.3–9.3.0   | 8.2.2–9.0.0  |
+| 2.4.0-2.4.10  |   7.6.3–9.5.0   | 8.5.2–9.1.0  |
+| 2.3.20–2.3.21 |   7.6.3–9.3.0   | 8.2.2–9.0.0  |
 |    2.3.10     |   7.6.3–9.0.0   | 8.2.2–9.0.0  |
 |     2.3.0     |   7.6.3–9.0.0   | 8.2.2–8.13.0 |
 | 2.2.20–2.2.21 |   7.6.3–8.14    | 7.3.1–8.11.1 |
@@ -211,21 +214,22 @@
 
 > [Compatibility guide for Kotlin Multiplatform | Kotlin Multiplatform Documentation](https://www.jetbrains.com/help/kotlin-multiplatform-dev/multiplatform-compatibility-guide.html#version-compatibility)
 
-| KGP version  | Gradle versions | AGP versions | XCode |
-| :----------: | :-------------: | :----------: | :---: |
-|    2.3.20    |   7.6.3–9.3.0   | 8.2.2–9.0.0  | 26.0  |
-|    2.3.10    |   7.6.3–9.0.0   | 8.2.2–9.0.0  | 26.0  |
-|    2.3.0     |   7.6.3–9.0.0   | 8.2.2–8.13.0 | 26.0  |
-|    2.2.21    |   7.6.3–8.14    | 7.3.1–8.11.1 | 26.0  |
-|    2.2.20    |   7.6.3–8.14    | 7.3.1–8.11.1 | 16.4  |
-| 2.2.0-2.2.10 |   7.6.3–8.14    | 7.3.1–8.10.0 | 16.3  |
-|    2.1.21    |  7.6.3–8.12.1   | 7.3.1–8.7.2  | 16.3  |
-|    2.1.20    |   7.6.3–8.11    | 7.4.2–8.7.2  | 16.0  |
-| 2.1.0–2.1.10 |   7.6.3-8.10*   | 7.4.2–8.7.2  | 16.0  |
-|    2.0.21    |    7.5-8.8*     |  7.4.2–8.5   | 16.0  |
-|    2.0.20    |    7.5-8.8*     |  7.4.2–8.5   | 15.3  |
-|    2.0.0     |     7.5-8.5     |  7.4.2–8.3   | 15.3  |
-|    1.9.20    |    7.5-8.1.1    |  7.4.2–8.2   | 15.0  |
+|  KGP version  | Gradle versions | AGP versions | XCode |
+| :-----------: | :-------------: | :----------: | :---: |
+| 2.4.0-2.4.10  |   7.6.3–9.5.0   | 8.5.2–9.1.0  | 26.4  |
+| 2.3.20–2.3.21 |   7.6.3–9.3.0   | 8.2.2–9.0.0  | 26.0  |
+|    2.3.10     |   7.6.3–9.0.0   | 8.2.2–9.0.0  | 26.0  |
+|     2.3.0     |   7.6.3–9.0.0   | 8.2.2–8.13.0 | 26.0  |
+|    2.2.21     |   7.6.3–8.14    | 7.3.1–8.11.1 | 26.0  |
+|    2.2.20     |   7.6.3–8.14    | 7.3.1–8.11.1 | 16.4  |
+| 2.2.0-2.2.10  |   7.6.3–8.14    | 7.3.1–8.10.0 | 16.3  |
+|    2.1.21     |  7.6.3–8.12.1   | 7.3.1–8.7.2  | 16.3  |
+|    2.1.20     |   7.6.3–8.11    | 7.4.2–8.7.2  | 16.0  |
+| 2.1.0–2.1.10  |   7.6.3-8.10*   | 7.4.2–8.7.2  | 16.0  |
+|    2.0.21     |    7.5-8.8*     |  7.4.2–8.5   | 16.0  |
+|    2.0.20     |    7.5-8.8*     |  7.4.2–8.5   | 15.3  |
+|     2.0.0     |     7.5-8.5     |  7.4.2–8.3   | 15.3  |
+|    1.9.20     |    7.5-8.1.1    |  7.4.2–8.2   | 15.0  |
 
 
 
