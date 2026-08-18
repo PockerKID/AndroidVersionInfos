@@ -149,7 +149,8 @@
 
 |                    Android Studio version                    | Required AGP version | Minimum AGP version |        API level        |
 | :----------------------------------------------------------: | :------------------: | :-----------------: | :---------------------: |
-| [Quail 4 \|2026.1.3<sup>Canary</sup>](https://developer.android.com/studio/preview/features#2026.1.4) |       7.1-9.3        |                     |                         |
+| [Rabbit 1 \|2026.2.1<sup>Canary</sup>](https://developer.android.com/studio/preview/features#2026.2.1) |       7.1-9.3        |                     |                         |
+| [Quail 4 \|2026.1.4<sup>RC</sup>](https://developer.android.com/studio/preview/features#2026.1.4) |       7.1-9.3        |                     |                         |
 | [Quail 3 \|2026.1.3](https://developer.android.com/studio/releases) |       7.1-9.3        |                     |                         |
 | [Quail 2 \|2026.1.2](https://developer.android.com/studio/releases/past-releases/as-quail-2-release-notes) |       7.1-9.3        |                     |                         |
 | [Quail 1 \|2026.1.1](https://developer.android.com/studio/releases/past-releases/as-quail-1-release-notes) |       7.1-9.2        |                     |                         |
