@@ -95,6 +95,7 @@
 
 |                         AGP version                          | Minimum required Gradle version | SDK Build Tools |      NDK      | JDK  |
 | :----------------------------------------------------------: | :-----------------------------: | :-------------: | :-----------: | :--: |
+| [9.4](https://developer.android.com/build/releases/agp-9-4-0-release-notes) |              9.6.0              |     36.0.0      | 28.2.13676358 |  17  |
 | [9.3](https://developer.android.com/build/releases/agp-9-3-0-release-notes) |              9.5.0              |     36.0.0      | 28.2.13676358 |  17  |
 | [9.2](https://developer.android.com/build/releases/agp-9-2-0-release-notes) |              9.4.1              |     36.0.0      | 28.2.13676358 |  17  |
 | [9.1](https://developer.android.com/build/releases/agp-9-1-0-release-notes) |              9.3.1              |     36.0.0      | 28.2.13676358 |  17  |
@@ -149,9 +150,9 @@
 
 |                    Android Studio version                    | Required AGP version | Minimum AGP version |        API level        |
 | :----------------------------------------------------------: | :------------------: | :-----------------: | :---------------------: |
-| [Rabbit 1 \|2026.2.1<sup>Canary</sup>](https://developer.android.com/studio/preview/features#2026.2.1) |       7.1-9.3        |                     |                         |
-| [Quail 4 \|2026.1.4<sup>RC</sup>](https://developer.android.com/studio/preview/features#2026.1.4) |       7.1-9.3        |                     |                         |
-| [Quail 3 \|2026.1.3](https://developer.android.com/studio/releases) |       7.1-9.3        |                     |                         |
+| [Rabbit 1 \|2026.2.1<sup>Canary</sup>](https://developer.android.com/studio/preview/features#2026.2.1) |       7.1-9.4        |                     |                         |
+| [Quail 4 \|2026.1.4](https://developer.android.com/studio/releases) |       7.1-9.4        |                     |                         |
+| [Quail 3 \|2026.1.3](https://developer.android.com/studio/releases/past-releases/as-quail-3-release-notes) |       7.1-9.3        |                     |                         |
 | [Quail 2 \|2026.1.2](https://developer.android.com/studio/releases/past-releases/as-quail-2-release-notes) |       7.1-9.3        |                     |                         |
 | [Quail 1 \|2026.1.1](https://developer.android.com/studio/releases/past-releases/as-quail-1-release-notes) |       7.1-9.2        |                     |                         |
 | [Panda 4 \|2025.3.4](https://developer.android.com/studio/releases/past-releases/as-panda-4-release-notes) |       7.1-9.2        |                     |                         |
@@ -268,6 +269,7 @@
 
 | ProGuard Version | JDK Version | Kotlin Version |
 | :--------------: | :---------: | :------------: |
+|       7.10       |     27      |      2.4       |
 |       7.9        |     26      |      2.3       |
 |       7.8        |     25      |      2.2       |
 |       7.7        |     24      |                |
