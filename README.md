@@ -95,6 +95,7 @@
 
 |                         AGP version                          | Minimum required Gradle version | SDK Build Tools |      NDK      | JDK  |
 | :----------------------------------------------------------: | :-----------------------------: | :-------------: | :-----------: | :--: |
+| [9.6](https://developer.android.com/build/releases/agp-9-6-0-release-notes) |              9.8.2              |     36.0.0      | 28.2.13676358 |  17  |
 | [9.5](https://developer.android.com/build/releases/agp-9-5-0-release-notes) |              9.6.0              |     36.0.0      | 28.2.13676358 |  17  |
 | [9.4](https://developer.android.com/build/releases/agp-9-4-0-release-notes) |              9.6.0              |     36.0.0      | 28.2.13676358 |  17  |
 | [9.3](https://developer.android.com/build/releases/agp-9-3-0-release-notes) |              9.5.0              |     36.0.0      | 28.2.13676358 |  17  |
@@ -151,7 +152,8 @@
 
 |                    Android Studio version                    | Required AGP version | Minimum AGP version |        API level        |
 | :----------------------------------------------------------: | :------------------: | :-----------------: | :---------------------: |
-| [Rabbit 3 \|2026.2.3<sup>Canary</sup>](https://developer.android.com/studio/preview/features#2026.2.3) |       7.1-9.5        |                     |                         |
+| [Stingray 1 \|2026.3.1<sup>Canary</sup>](https://developer.android.com/studio/preview/features#2026.3.1) |       7.1-9.6        |                     |                         |
+| [Rabbit 3 \|2026.2.3<sup>RC</sup>](https://developer.android.com/studio/preview/features#2026.2.3) |       7.1-9.5        |                     |                         |
 | [Rabbit 2 \|2026.2.2](https://developer.android.com/studio/releases) |       7.1-9.5        |                     |                         |
 | [Rabbit 1 \|2026.2.1](https://developer.android.com/studio/releases/past-releases/as-rabbit-1-release-notes) |       7.1-9.4        |                     |                         |
 | [Quail 4 \|2026.1.4](https://developer.android.com/studio/releases/past-releases/as-quail-4-release-notes) |       7.1-9.4        |                     |                         |
