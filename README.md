@@ -10,6 +10,7 @@
 
 | VersionCodeName                                              | API Level | Name                                                         |  Time   |
 | :----------------------------------------------------------- | :-------: | :----------------------------------------------------------- | :-----: |
+|                                                              |           |                                                              |         |
 | Build.VERSION_CODES.[CinnamonBun](https://developer.android.com/about/versions/17/setup-sdk) |    37     | [17.0(CinnamonBun)](https://developer.android.com/about/versions/17) | 2026.06 |
 | Build.VERSION_CODES.[Baklava](https://cs.android.com/android/platform/superproject/main/+/main:external/robolectric/annotations/src/main/java/org/robolectric/versioning/AndroidVersions.java;drc=36303b838229bcd21b0d72278dd6879497bc285b;bpv=1;bpt=1;l=744?q=Baklava&ss=android%2Fplatform%2Fsuperproject%2Fmain) |    36     | [16.0(Baklava)](https://developer.android.com/about/versions/16) | 2025.06 |
 | Build.VERSION_CODES.VANILLA_ICE_CREAM                        |    35     | [15.0(Vanilla Ice Cream)](https://developer.android.com/about/versions/15) | 2024.09 |
@@ -66,7 +67,9 @@
 
 | Android Version | API Level |                         JDK Version                          |
 | :-------------: | :-------: | :----------------------------------------------------------: |
+|    Android18    |    38     | [25](https://developer.android.com/about/versions/18/features-and-changes#openjdk-25-apis-for-27q2) |
 |   Android 17    |    37     |                              -                               |
+|                 |           |                                                              |
 |   Android 16    |    36     |                              -                               |
 |   Android 15    |    35     | [17](https://developer.android.com/about/versions/15/features#core-libraries) |
 |   Android 14    |    34     | [17](https://developer.android.com/about/versions/14/features#core-libraries) |
@@ -93,50 +96,50 @@
 >
 > [Past Android Gradle plugin releases](https://developer.android.com/build/releases/past-releases)
 
-|                         AGP version                          | Minimum required Gradle version | SDK Build Tools |      NDK      | JDK  |
-| :----------------------------------------------------------: | :-----------------------------: | :-------------: | :-----------: | :--: |
-| [9.6](https://developer.android.com/build/releases/agp-9-6-0-release-notes) |              9.8.2              |     36.0.0      | 28.2.13676358 |  17  |
-| [9.5](https://developer.android.com/build/releases/agp-9-5-0-release-notes) |              9.6.0              |     36.0.0      | 28.2.13676358 |  17  |
-| [9.4](https://developer.android.com/build/releases/agp-9-4-0-release-notes) |              9.6.0              |     36.0.0      | 28.2.13676358 |  17  |
-| [9.3](https://developer.android.com/build/releases/agp-9-3-0-release-notes) |              9.5.0              |     36.0.0      | 28.2.13676358 |  17  |
-| [9.2](https://developer.android.com/build/releases/agp-9-2-0-release-notes) |              9.4.1              |     36.0.0      | 28.2.13676358 |  17  |
-| [9.1](https://developer.android.com/build/releases/agp-9-1-0-release-notes) |              9.3.1              |     36.0.0      | 28.2.13676358 |  17  |
-| [9.0](https://developer.android.com/build/releases/agp-9-0-0-release-notes) |              9.1.0              |     36.0.0      | 28.2.13676358 |  17  |
-| [8.13](https://developer.android.com/build/releases/gradle-plugin#compatibility) |              8.13               |     35.0.0      | 27.0.12077973 |  17  |
-| [8.12](https://developer.android.com/build/releases/past-releases/agp-8-12-0-release-notes) |              8.13               |     35.0.0      | 27.0.12077973 |  17  |
-| [8.11](https://developer.android.com/build/releases/past-releases/agp-8-11-0-release-notes) |              8.13               |     35.0.0      | 27.0.12077973 |  17  |
-| [8.10](https://developer.android.com/build/releases/past-releases/agp-8-10-0-release-notes) |             8.11.1              |     35.0.0      | 27.0.12077973 |  17  |
-| [8.9](https://developer.android.com/build/releases/past-releases/agp-8-9-0-release-notes) |             8.11.1              |     35.0.0      | 27.0.12077973 |  17  |
-| [8.8](https://developer.android.com/build/releases/past-releases/agp-8-8-0-release-notes) |             8.10.2              |     35.0.0      | 27.0.12077973 |  17  |
-| [8.7](https://developer.android.com/build/releases/past-releases/agp-8-7-0-release-notes) |               8.9               |     34.0.0      | 27.0.12077973 |  17  |
-| [8.6](https://developer.android.com/build/releases/past-releases/agp-8-6-0-release-notes) |               8.7               |     34.0.0      | 26.1.10909125 |  17  |
-| [8.5](https://developer.android.com/build/releases/past-releases/agp-8-5-0-release-notes) |               8.7               |     34.0.0      | 26.1.10909125 |  17  |
-| [8.4](https://developer.android.com/build/releases/past-releases/agp-8-4-0-release-notes) |               8.6               |     34.0.0      | 26.1.10909125 |  17  |
-| [8.3](https://developer.android.com/build/releases/past-releases/agp-8-3-0-release-notes) |               8.4               |     34.0.0      | 25.1.8937393  |  17  |
-| [8.2](https://developer.android.com/build/releases/past-releases/agp-8-2-0-release-notes) |               8.2               |     34.0.0      | 25.1.8937393  |  17  |
-| [8.1](https://developer.android.com/build/releases/past-releases/agp-8-1-0-release-notes) |               8.0               |     33.0.1      | 25.1.8937393  |  17  |
-| [8.0](https://developer.android.com/build/releases/past-releases/agp-8-0-0-release-notes) |               8.0               |     30.0.3      | 25.1.8937393  |  17  |
-| [7.4](https://developer.android.com/build/releases/past-releases/agp-7-4-0-release-notes) |               7.5               |     30.0.3      | 23.1.7779620  |  11  |
-| [7.3](https://developer.android.com/build/releases/past-releases/agp-7-3-0-release-notes) |               7.4               |     30.0.3      | 23.1.7779620  |  11  |
-| [7.2](https://developer.android.com/build/releases/past-releases/agp-7-2-0-release-notes) |              7.3.3              |     30.0.3      | 21.4.7075529  |  11  |
-| [7.1](https://developer.android.com/build/releases/past-releases/agp-7-1-0-release-notes) |               7.2               |     30.0.3      | 21.4.7075529  |  11  |
-| [7.0](https://developer.android.com/build/releases/past-releases/agp-7-0-0-release-notes) |               7.0               |     30.0.3      | 21.4.7075529  |  11  |
-|                            4.2.0+                            |              6.7.1              |     30.0.2      | 21.4.7075529  |      |
-|                            4.1.0+                            |              6.5+               |     29.0.2      | 21.1.6352462  |      |
-|                            4.0.0+                            |             6.1.1+              |     29.0.2      |               |      |
-|                        3.6.0 - 3.6.4                         |             5.6.4+              |                 |               |      |
-|                        3.5.0 - 3.5.4                         |             5.4.1+              |                 |               |      |
-|                        3.4.0 - 3.4.3                         |             5.1.1+              |                 |               |      |
-|                        3.3.0 - 3.3.3                         |             4.10.1+             |                 |               |      |
-|                        3.2.0 - 3.2.1                         |              4.6+               |                 |               |      |
-|                            3.1.0+                            |              4.4+               |                 |               |      |
-|                            3.0.0+                            |              4.1+               |                 |               |      |
-|                            2.3.0+                            |              3.3+               |                 |               |      |
-|                        2.1.3 - 2.2.3                         |          2.14.1 - 3.5           |                 |               |      |
-|                        2.0.0 - 2.1.2                         |           2.10 - 2.13           |                 |               |      |
-|                            1.5.0                             |          2.2.1 - 2.13           |                 |               |      |
-|                        1.2.0 - 1.3.1                         |           2.2.1 - 2.9           |                 |               |      |
-|                        1.0.0 - 1.1.3                         |           2.2.1 - 2.3           |                 |               |      |
+|                         AGP version                          | Minimum required Gradle version | SDK Build Tools |      NDK      | JDK  |                  Kotlin Gradle plugin (KGP)                  |
+| :----------------------------------------------------------: | :-----------------------------: | :-------------: | :-----------: | :--: | :----------------------------------------------------------: |
+| [9.6](https://developer.android.com/build/releases/agp-9-6-0-release-notes) |              9.9.3              |     37.0.0      | 28.2.13676358 |  17  | [2.5.0](https://developer.android.com/build/releases/agp-9-6-0-release-notes#kgp-default-and-minimum-versions) |
+| [9.5](https://developer.android.com/build/releases/agp-9-5-0-release-notes) |              9.6.0              |     36.0.0      | 28.2.13676358 |  17  |                                                              |
+| [9.4](https://developer.android.com/build/releases/agp-9-4-0-release-notes) |              9.6.0              |     36.0.0      | 28.2.13676358 |  17  |                                                              |
+| [9.3](https://developer.android.com/build/releases/agp-9-3-0-release-notes) |              9.5.0              |     36.0.0      | 28.2.13676358 |  17  |                                                              |
+| [9.2](https://developer.android.com/build/releases/agp-9-2-0-release-notes) |              9.4.1              |     36.0.0      | 28.2.13676358 |  17  |                                                              |
+| [9.1](https://developer.android.com/build/releases/agp-9-1-0-release-notes) |              9.3.1              |     36.0.0      | 28.2.13676358 |  17  |                                                              |
+| [9.0](https://developer.android.com/build/releases/agp-9-0-0-release-notes) |              9.1.0              |     36.0.0      | 28.2.13676358 |  17  | [ 2.2.10](https://developer.android.com/build/releases/agp-9-0-0-release-notes#runtime-dependency-on-kotlin-gradle-plugin) |
+| [8.13](https://developer.android.com/build/releases/gradle-plugin#compatibility) |              8.13               |     35.0.0      | 27.0.12077973 |  17  |                                                              |
+| [8.12](https://developer.android.com/build/releases/past-releases/agp-8-12-0-release-notes) |              8.13               |     35.0.0      | 27.0.12077973 |  17  |                                                              |
+| [8.11](https://developer.android.com/build/releases/past-releases/agp-8-11-0-release-notes) |              8.13               |     35.0.0      | 27.0.12077973 |  17  |                                                              |
+| [8.10](https://developer.android.com/build/releases/past-releases/agp-8-10-0-release-notes) |             8.11.1              |     35.0.0      | 27.0.12077973 |  17  |                                                              |
+| [8.9](https://developer.android.com/build/releases/past-releases/agp-8-9-0-release-notes) |             8.11.1              |     35.0.0      | 27.0.12077973 |  17  |                                                              |
+| [8.8](https://developer.android.com/build/releases/past-releases/agp-8-8-0-release-notes) |             8.10.2              |     35.0.0      | 27.0.12077973 |  17  |                                                              |
+| [8.7](https://developer.android.com/build/releases/past-releases/agp-8-7-0-release-notes) |               8.9               |     34.0.0      | 27.0.12077973 |  17  |                                                              |
+| [8.6](https://developer.android.com/build/releases/past-releases/agp-8-6-0-release-notes) |               8.7               |     34.0.0      | 26.1.10909125 |  17  |                                                              |
+| [8.5](https://developer.android.com/build/releases/past-releases/agp-8-5-0-release-notes) |               8.7               |     34.0.0      | 26.1.10909125 |  17  |                                                              |
+| [8.4](https://developer.android.com/build/releases/past-releases/agp-8-4-0-release-notes) |               8.6               |     34.0.0      | 26.1.10909125 |  17  |                                                              |
+| [8.3](https://developer.android.com/build/releases/past-releases/agp-8-3-0-release-notes) |               8.4               |     34.0.0      | 25.1.8937393  |  17  |                                                              |
+| [8.2](https://developer.android.com/build/releases/past-releases/agp-8-2-0-release-notes) |               8.2               |     34.0.0      | 25.1.8937393  |  17  |                                                              |
+| [8.1](https://developer.android.com/build/releases/past-releases/agp-8-1-0-release-notes) |               8.0               |     33.0.1      | 25.1.8937393  |  17  |                                                              |
+| [8.0](https://developer.android.com/build/releases/past-releases/agp-8-0-0-release-notes) |               8.0               |     30.0.3      | 25.1.8937393  |  17  |                                                              |
+| [7.4](https://developer.android.com/build/releases/past-releases/agp-7-4-0-release-notes) |               7.5               |     30.0.3      | 23.1.7779620  |  11  |                                                              |
+| [7.3](https://developer.android.com/build/releases/past-releases/agp-7-3-0-release-notes) |               7.4               |     30.0.3      | 23.1.7779620  |  11  |                                                              |
+| [7.2](https://developer.android.com/build/releases/past-releases/agp-7-2-0-release-notes) |              7.3.3              |     30.0.3      | 21.4.7075529  |  11  |                                                              |
+| [7.1](https://developer.android.com/build/releases/past-releases/agp-7-1-0-release-notes) |               7.2               |     30.0.3      | 21.4.7075529  |  11  |                                                              |
+| [7.0](https://developer.android.com/build/releases/past-releases/agp-7-0-0-release-notes) |               7.0               |     30.0.3      | 21.4.7075529  |  11  |                                                              |
+|                            4.2.0+                            |              6.7.1              |     30.0.2      | 21.4.7075529  |      |                                                              |
+|                            4.1.0+                            |              6.5+               |     29.0.2      | 21.1.6352462  |      |                                                              |
+|                            4.0.0+                            |             6.1.1+              |     29.0.2      |               |      |                                                              |
+|                        3.6.0 - 3.6.4                         |             5.6.4+              |                 |               |      |                                                              |
+|                        3.5.0 - 3.5.4                         |             5.4.1+              |                 |               |      |                                                              |
+|                        3.4.0 - 3.4.3                         |             5.1.1+              |                 |               |      |                                                              |
+|                        3.3.0 - 3.3.3                         |             4.10.1+             |                 |               |      |                                                              |
+|                        3.2.0 - 3.2.1                         |              4.6+               |                 |               |      |                                                              |
+|                            3.1.0+                            |              4.4+               |                 |               |      |                                                              |
+|                            3.0.0+                            |              4.1+               |                 |               |      |                                                              |
+|                            2.3.0+                            |              3.3+               |                 |               |      |                                                              |
+|                        2.1.3 - 2.2.3                         |          2.14.1 - 3.5           |                 |               |      |                                                              |
+|                        2.0.0 - 2.1.2                         |           2.10 - 2.13           |                 |               |      |                                                              |
+|                            1.5.0                             |          2.2.1 - 2.13           |                 |               |      |                                                              |
+|                        1.2.0 - 1.3.1                         |           2.2.1 - 2.9           |                 |               |      |                                                              |
+|                        1.0.0 - 1.1.3                         |           2.2.1 - 2.3           |                 |               |      |                                                              |
 
 
 
@@ -150,43 +153,44 @@
 >
 > [Android Gradle plugin and Android Studio compatibility](https://developer.android.com/studio/releases#android_gradle_plugin_and_android_studio_compatibility)
 
-|                    Android Studio version                    | Required AGP version | Minimum AGP version |        API level        |
-| :----------------------------------------------------------: | :------------------: | :-----------------: | :---------------------: |
-| [Stingray 1 \|2026.3.1<sup>Canary</sup>](https://developer.android.com/studio/preview/features#2026.3.1) |       7.1-9.6        |                     |                         |
-| [Rabbit 3 \|2026.2.3](https://developer.android.com/studio/releases) |       7.1-9.5        |                     |                         |
-| [Rabbit 2 \|2026.2.2](https://developer.android.com/studio/releases/past-releases/as-rabbit-2-release-notes) |       7.1-9.5        |                     |                         |
-| [Rabbit 1 \|2026.2.1](https://developer.android.com/studio/releases/past-releases/as-rabbit-1-release-notes) |       7.1-9.4        |                     |                         |
-| [Quail 4 \|2026.1.4](https://developer.android.com/studio/releases/past-releases/as-quail-4-release-notes) |       7.1-9.4        |                     |                         |
-| [Quail 3 \|2026.1.3](https://developer.android.com/studio/releases/past-releases/as-quail-3-release-notes) |       7.1-9.3        |                     |                         |
-| [Quail 2 \|2026.1.2](https://developer.android.com/studio/releases/past-releases/as-quail-2-release-notes) |       7.1-9.3        |                     |                         |
-| [Quail 1 \|2026.1.1](https://developer.android.com/studio/releases/past-releases/as-quail-1-release-notes) |       7.1-9.2        |                     |                         |
-| [Panda 4 \|2025.3.4](https://developer.android.com/studio/releases/past-releases/as-panda-4-release-notes) |       7.1-9.2        |                     |                         |
-| [Panda 3 \|2025.3.3](https://developer.android.com/studio/releases/past-releases/as-panda-3-release-notes) |       7.0-9.1        |        9.1.1        |           37            |
-| [Panda 2 \|2025.3.2](https://developer.android.com/studio/releases/past-releases/as-panda-2-release-notes) |       7.0-9.1        |                     |                         |
-| [Panda 1 \| 2025.3.1](https://developer.android.com/studio/releases/past-releases/as-panda-1-release-notes) |       7.0-9.0        |                     |                         |
-| [Otter 3 Feature Drop \| 2025.2.3](https://developer.android.com/studio/releases/past-releases/as-otter-3-feature-drop-release-notes) |       4.2-9.0        |                     |                         |
-| [Otter 2 Feature Drop \| 2025.2.2](https://developer.android.com/studio/releases/past-releases/as-otter-2-feature-drop-release-notes) |       4.1-8.13       |                     |                         |
-| [Otter \| 2025.2.1](https://developer.android.com/studio/releases/past-releases/as-otter-release-notes) |       4.0-8.13       |                     |                         |
-| [Narwhal 4 Feature Drop \| 2025.1.4](https://developer.android.com/studio/releases/past-releases/as-narwhal-4-feature-drop-release-notes) |       4.0-8.13       |                     |                         |
-| [Narwhal 3 Feature Drop \| 2025.1.3](https://developer.android.com/studio/releases) |       4.0-8.13       |       8.13.0        |          36.1           |
-| [Narwhal Feature Drop \| 2025.1.2](https://developer.android.com/studio/releases/past-releases/as-narwhal-feature-drop-release-notes) |       4.0-8.12       |                     |                         |
-| [Narwhal \| 2025.1.1](https://developer.android.com/studio/releases/past-releases/as-narwhal-release-notes) |       3.2-8.11       |                     |                         |
-| [Meerkat Feature Drop \| 2024.3.2](https://developer.android.com/studio/releases/past-releases/as-meerkat-feature-drop-release-notes) |       3.2-8.10       |                     |                         |
-| [Meerkat \| 2024.3.1](https://developer.android.com/studio/releases/past-releases/as-meerkat-release-notes) |       3.2-8.9        |        8.9.1        |          36.0           |
-| [Ladybug Feature Drop \| 2024.2.2](https://developer.android.com/studio/releases/past-releases/as-ladybug-feature-drop-release-notes) |       3.2-8.8        |                     |                         |
-| [Ladybug \| 2024.2.1](https://developer.android.com/studio/releases/past-releases/as-ladybug-release-notes) |       3.2-8.7        |        8.6.0        |           35            |
-| [Koala Feature Drop \| 2024.1.2](https://developer.android.com/studio/releases/past-releases/as-koala-feature-drop-release-notes) |       3.2-8.6        |                     |           35            |
-| [Koala \| 2024.1.1](https://developer.android.com/studio/releases/past-releases/as-koala-release-notes) |       3.2-8.5        |                     |                         |
-| [Jellyfish \| 2023.3.1](https://developer.android.com/studio/releases/past-releases/as-jellyfish-release-notes) |       3.2-8.4        |         8.4         | VanillaIceCream preview |
-| [Iguana \| 2023.2.1](https://developer.android.com/studio/releases/past-releases/as-iguana-release-notes) |       3.2-8.3        |                     |                         |
-| [Hedgehog \| 2023.1.1](https://developer.android.com/studio/releases/past-releases/as-hedgehog-release-notes) |       3.2-8.2        |        8.1.1        |           34            |
-| [Giraffe \| 2022.3.1](https://developer.android.com/studio/releases/past-releases/as-giraffe-release-notes) |       3.2-8.1        |                     |                         |
-| [Flamingo \| 2022.2.1](https://developer.android.com/studio/releases/past-releases/as-flamingo-release-notes) |       3.2-8.0        |         7.2         |           33            |
-| [Electric Eel \| 2022.1.1](https://developer.android.com/studio/releases/past-releases/as-electric-eel-release-notes) |       3.2-7.4        |                     |                         |
-| [Dolphin \| 2021.3.1](https://developer.android.com/studio/releases/past-releases/as-dolphin-release-notes) |       3.2-7.3        |                     |                         |
-| [Chipmunk \| 2021.2.1](https://developer.android.com/studio/releases/past-releases/as-chipmunk-release-notes) |       3.2-7.2        |                     |                         |
-| [Bumblebee \| 2021.1.1](https://developer.android.com/studio/releases/past-releases/as-bumblebee-release-notes) |       3.2-7.1        |                     |                         |
-| [Arctic Fox \| 2020.3.1](https://developer.android.com/studio/releases/past-releases/as-arctic-fox-release-notes) |       3.1-7.0        |                     |                         |
+|                    Android Studio version                    | Required AGP version | Minimum AGP version |      |        API level        |
+| :----------------------------------------------------------: | :------------------: | :-----------------: | ---- | :---------------------: |
+| [Stingray 2 \|2026.3.2<sup>Canary</sup>](https://developer.android.com/studio/preview/features#2026.3.2) |       7.1-9.6        |                     |      |                         |
+| [Stingray 1 \|2026.3.1<sup>RC</sup>](https://developer.android.com/studio/preview/features#2026.3.1) |       7.1-9.6        |                     |      |                         |
+| [Rabbit 3 \|2026.2.3](https://developer.android.com/studio/releases) |       7.1-9.5        |                     |      |                         |
+| [Rabbit 2 \|2026.2.2](https://developer.android.com/studio/releases/past-releases/as-rabbit-2-release-notes) |       7.1-9.5        |                     |      |                         |
+| [Rabbit 1 \|2026.2.1](https://developer.android.com/studio/releases/past-releases/as-rabbit-1-release-notes) |       7.1-9.4        |                     |      |                         |
+| [Quail 4 \|2026.1.4](https://developer.android.com/studio/releases/past-releases/as-quail-4-release-notes) |       7.1-9.4        |                     |      |                         |
+| [Quail 3 \|2026.1.3](https://developer.android.com/studio/releases/past-releases/as-quail-3-release-notes) |       7.1-9.3        |                     |      |                         |
+| [Quail 2 \|2026.1.2](https://developer.android.com/studio/releases/past-releases/as-quail-2-release-notes) |       7.1-9.3        |                     |      |                         |
+| [Quail 1 \|2026.1.1](https://developer.android.com/studio/releases/past-releases/as-quail-1-release-notes) |       7.1-9.2        |                     |      |                         |
+| [Panda 4 \|2025.3.4](https://developer.android.com/studio/releases/past-releases/as-panda-4-release-notes) |       7.1-9.2        |                     |      |                         |
+| [Panda 3 \|2025.3.3](https://developer.android.com/studio/releases/past-releases/as-panda-3-release-notes) |       7.0-9.1        |        9.1.1        |      |           37            |
+| [Panda 2 \|2025.3.2](https://developer.android.com/studio/releases/past-releases/as-panda-2-release-notes) |       7.0-9.1        |                     |      |                         |
+| [Panda 1 \| 2025.3.1](https://developer.android.com/studio/releases/past-releases/as-panda-1-release-notes) |       7.0-9.0        |                     |      |                         |
+| [Otter 3 Feature Drop \| 2025.2.3](https://developer.android.com/studio/releases/past-releases/as-otter-3-feature-drop-release-notes) |       4.2-9.0        |                     |      |                         |
+| [Otter 2 Feature Drop \| 2025.2.2](https://developer.android.com/studio/releases/past-releases/as-otter-2-feature-drop-release-notes) |       4.1-8.13       |                     |      |                         |
+| [Otter \| 2025.2.1](https://developer.android.com/studio/releases/past-releases/as-otter-release-notes) |       4.0-8.13       |                     |      |                         |
+| [Narwhal 4 Feature Drop \| 2025.1.4](https://developer.android.com/studio/releases/past-releases/as-narwhal-4-feature-drop-release-notes) |       4.0-8.13       |                     |      |                         |
+| [Narwhal 3 Feature Drop \| 2025.1.3](https://developer.android.com/studio/releases) |       4.0-8.13       |       8.13.0        |      |          36.1           |
+| [Narwhal Feature Drop \| 2025.1.2](https://developer.android.com/studio/releases/past-releases/as-narwhal-feature-drop-release-notes) |       4.0-8.12       |                     |      |                         |
+| [Narwhal \| 2025.1.1](https://developer.android.com/studio/releases/past-releases/as-narwhal-release-notes) |       3.2-8.11       |                     |      |                         |
+| [Meerkat Feature Drop \| 2024.3.2](https://developer.android.com/studio/releases/past-releases/as-meerkat-feature-drop-release-notes) |       3.2-8.10       |                     |      |                         |
+| [Meerkat \| 2024.3.1](https://developer.android.com/studio/releases/past-releases/as-meerkat-release-notes) |       3.2-8.9        |        8.9.1        |      |          36.0           |
+| [Ladybug Feature Drop \| 2024.2.2](https://developer.android.com/studio/releases/past-releases/as-ladybug-feature-drop-release-notes) |       3.2-8.8        |                     |      |                         |
+| [Ladybug \| 2024.2.1](https://developer.android.com/studio/releases/past-releases/as-ladybug-release-notes) |       3.2-8.7        |        8.6.0        |      |           35            |
+| [Koala Feature Drop \| 2024.1.2](https://developer.android.com/studio/releases/past-releases/as-koala-feature-drop-release-notes) |       3.2-8.6        |                     |      |           35            |
+| [Koala \| 2024.1.1](https://developer.android.com/studio/releases/past-releases/as-koala-release-notes) |       3.2-8.5        |                     |      |                         |
+| [Jellyfish \| 2023.3.1](https://developer.android.com/studio/releases/past-releases/as-jellyfish-release-notes) |       3.2-8.4        |         8.4         |      | VanillaIceCream preview |
+| [Iguana \| 2023.2.1](https://developer.android.com/studio/releases/past-releases/as-iguana-release-notes) |       3.2-8.3        |                     |      |                         |
+| [Hedgehog \| 2023.1.1](https://developer.android.com/studio/releases/past-releases/as-hedgehog-release-notes) |       3.2-8.2        |        8.1.1        |      |           34            |
+| [Giraffe \| 2022.3.1](https://developer.android.com/studio/releases/past-releases/as-giraffe-release-notes) |       3.2-8.1        |                     |      |                         |
+| [Flamingo \| 2022.2.1](https://developer.android.com/studio/releases/past-releases/as-flamingo-release-notes) |       3.2-8.0        |         7.2         |      |           33            |
+| [Electric Eel \| 2022.1.1](https://developer.android.com/studio/releases/past-releases/as-electric-eel-release-notes) |       3.2-7.4        |                     |      |                         |
+| [Dolphin \| 2021.3.1](https://developer.android.com/studio/releases/past-releases/as-dolphin-release-notes) |       3.2-7.3        |                     |      |                         |
+| [Chipmunk \| 2021.2.1](https://developer.android.com/studio/releases/past-releases/as-chipmunk-release-notes) |       3.2-7.2        |                     |      |                         |
+| [Bumblebee \| 2021.1.1](https://developer.android.com/studio/releases/past-releases/as-bumblebee-release-notes) |       3.2-7.1        |                     |      |                         |
+| [Arctic Fox \| 2020.3.1](https://developer.android.com/studio/releases/past-releases/as-arctic-fox-release-notes) |       3.1-7.0        |                     |      |                         |
 
 
 
